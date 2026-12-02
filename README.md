@@ -8,16 +8,20 @@ Entry for [The Microwave's Best Excuse](https://make.fun/bounty/u-bussines-alfie
 
 Join make.fun with my referral: https://make.fun/r/v4m1pbv2
 
-## Usage
+## Running it
 
-Requires Node 22+ (TypeScript runs as-is). The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`):
+Node 22 or newer runs the TypeScript directly. It writes the excuse to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to `/output/entry.txt`:
 
 ```sh
 node main.ts
 ```
 
-## Files
+## What's in here
 
-- `main.ts` — entry program (node stdlib only); validates the gate (1–280 chars, non-blank, single line), writes the line with no trailing newline, and verifies it byte-for-byte on read-back.
+- `main.ts` — the entry program, standard library only; it checks the
+  one-line gate (1–280 characters, non-blank, single line, one sentence),
+  writes the line with no trailing newline, and reads it back to confirm
+  an exact match.
 - `LICENSE` — MIT.
-- `prompt.txt` — the exact prompt this entry was built from.
+- `prompt.txt` — the prompt this entry was built from, word for word.
